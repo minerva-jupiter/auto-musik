@@ -1,5 +1,5 @@
 use crate::data::{Bar, Chord, NoteEvent, Tonality};
-use rand::Rng;
+use rand::RngExt;
 use rand::prelude::IndexedRandom;
 use std::collections::HashMap;
 
